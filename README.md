@@ -16,7 +16,7 @@
 | `render.yaml` | ตั้งค่าสำเร็จรูปสำหรับ Render |
 | `public/` | ไฟล์เกมทั้งหมด |
 
-## ทางที่ 1: นำขึ้น Render (ฟรี แนะนำ)
+## ทางที่ 1: นำขึ้น  Render (ฟรี แนะนำ)
 
 1. สมัคร [GitHub](https://github.com) แล้วสร้าง repository ใหม่ อัปโหลดไฟล์ทั้งหมดในชุดนี้ขึ้นไป (ยกเว้นโฟลเดอร์ `node_modules` ถ้ามี)
 2. สมัคร [Render](https://render.com) ด้วยบัญชี GitHub
